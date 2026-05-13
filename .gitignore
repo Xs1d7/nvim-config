@@ -1,0 +1,14 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+
+.lazy.lua
+lazy-lock.json
+/lazy-repo.txt
+/plugin/
+/node_modules/
